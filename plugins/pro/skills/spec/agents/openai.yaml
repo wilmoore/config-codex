@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Spec"
+  short_description: "Inspect imported specs and backlog traceability."
+  default_prompt: "Use $pro:spec to inspect the imported project specifications."

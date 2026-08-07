@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Ops"
+  short_description: "Execute a lightweight operational workflow."
+  default_prompt: "Use $pro:ops to complete this lightweight operational task."

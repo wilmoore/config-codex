@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro PR"
+  short_description: "Prepare and create a complete pull request"
+  default_prompt: "Use $pro:pr to prepare this branch and create a pull request."

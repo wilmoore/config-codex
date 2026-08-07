@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Backlog MVP"
+  short_description: "Implement all MUST backlog items as one batch."
+  default_prompt: "Use $pro:backlog-mvp to implement the complete MVP backlog."

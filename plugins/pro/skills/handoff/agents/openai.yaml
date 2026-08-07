@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Handoff"
+  short_description: "Generate comprehensive codebase handoff docs."
+  default_prompt: "Use $pro:handoff to generate a comprehensive codebase handoff."

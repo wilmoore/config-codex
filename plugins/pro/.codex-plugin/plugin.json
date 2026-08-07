@@ -1,0 +1,30 @@
+{
+  "name": "pro",
+  "version": "0.1.0+codex.20260731163158",
+  "description": "Structured planning, implementation, backlog, auditing, documentation, onboarding, operations, pull request, and delivery workflows.",
+  "author": {
+    "name": "Wil Moore"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pro",
+    "shortDescription": "Run structured software-delivery workflows.",
+    "longDescription": "Pro provides structured workflows for planning and implementation, backlog and specification management, audits and quality gates, documentation and onboarding, lightweight operations, and pull request delivery.",
+    "developerName": "Wil Moore",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Plan and implement a new feature.",
+      "Diagnose a bug or run a technical spike.",
+      "Select, add, or resume backlog work.",
+      "Audit this project for quality and security.",
+      "Configure quality gates or generate project documentation.",
+      "Park, resume, or complete a batch of backlog work.",
+      "Prepare this branch and create a pull request.",
+      "Complete cleanup after this pull request merged."
+    ]
+  }
+}

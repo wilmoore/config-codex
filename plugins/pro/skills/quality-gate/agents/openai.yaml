@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Quality Gate"
+  short_description: "Configure matching CI and pre-commit checks."
+  default_prompt: "Use $pro:quality-gate to configure CI and local quality checks."

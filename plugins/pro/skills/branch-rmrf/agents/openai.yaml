@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Branch RMRF"
+  short_description: "Permanently remove a branch and its artifacts."
+  default_prompt: "Use $pro:branch-rmrf to permanently remove the current work branch."

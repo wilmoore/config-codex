@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Onboarding"
+  short_description: "Guide and verify developer environment setup."
+  default_prompt: "Use $pro:onboarding to onboard a developer to this repository."

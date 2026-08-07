@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pro spec-import"
+  short_description: "Structured Pro workflow for spec-import."

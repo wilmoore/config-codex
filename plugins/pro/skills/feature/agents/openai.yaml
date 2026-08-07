@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Feature"
+  short_description: "Plan and implement a feature safely"
+  default_prompt: "Use $pro:feature to plan and implement this feature on a dedicated branch."

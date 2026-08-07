@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro README"
+  short_description: "Create or carefully improve a project README."
+  default_prompt: "Use $pro:readme to create or improve this project README."

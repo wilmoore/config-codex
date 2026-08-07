@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Repository Audit"
+  short_description: "Check repository secrets and public readiness."
+  default_prompt: "Use $pro:audit-repo to assess whether this repository is safe to make public."

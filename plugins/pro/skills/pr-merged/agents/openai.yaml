@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro PR Merged"
+  short_description: "Finish post-merge cleanup and release tagging"
+  default_prompt: "Use $pro:pr-merged to finish cleanup after this pull request merged."

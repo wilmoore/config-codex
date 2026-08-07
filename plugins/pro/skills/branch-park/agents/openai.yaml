@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Branch Park"
+  short_description: "Pause work while preserving resumable context."
+  default_prompt: "Use $pro:branch-park to safely pause the current branch."
