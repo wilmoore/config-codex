@@ -8,10 +8,23 @@ description: Prepare a completed branch for review and create a comprehensive Gi
 ## Preconditions
 
 1. Verify the current directory is a Git repository, identify the current branch and base branch, inspect worktree state, and confirm a remote exists.
-2. Verify GitHub CLI authentication with `gh auth status`.
-3. If authentication, repository initialization, or a remote is missing, explain the exact blocker. Do not initialize a repository, publish a new GitHub repository, or choose repository visibility without explicit user authorization.
+2. Verify GitHub CLI authentication using the automatic recovery sequence below. Continue this workflow in the same invocation as soon as any credential passes validation.
+3. If authentication remains unavailable after exhausting the recovery sequence, or if repository initialization or a remote is missing, explain the exact blocker. Do not initialize a repository, publish a new GitHub repository, or choose repository visibility without explicit user authorization.
 4. Confirm the current branch is not the base branch and contains the intended work.
 5. Preserve unrelated changes. Never sweep unrelated files into the PR.
+
+### Recover GitHub CLI authentication automatically
+
+Derive the GitHub hostname from the target remote and pass it explicitly to every authentication and API command. Use `GH_TOKEN` and `GITHUB_TOKEN` candidates for `github.com`; for a GitHub Enterprise Server host, use only its applicable `GH_ENTERPRISE_TOKEN` and `GITHUB_ENTERPRISE_TOKEN` candidates. Treat `gh auth status` as diagnostic output, not sufficient proof that the credential usable by subsequent commands works. Validate each candidate by running both `gh api --hostname <host> user --jq .login` and `gh api --hostname <host> repos/{owner}/{repo} --jq .full_name` from the target repository. Never print credential values.
+
+1. Try the current environment first with `gh auth status --hostname <host>`, followed by the two API validation calls. This deliberately gives a valid environment token precedence over broken stored credentials.
+2. If current-environment validation fails and an applicable environment token is set, retry all validation commands with both token aliases for that host removed. For `github.com`, use `env -u GH_TOKEN -u GITHUB_TOKEN`; use the corresponding enterprise aliases for a GitHub Enterprise Server host. This checks the stored GitHub CLI credential independently.
+3. If neither candidate works, immediately run `env -u GH_TOKEN -u GITHUB_TOKEN gh auth login --hostname <host> --web` for `github.com`, or the equivalent command with both enterprise token aliases removed for GitHub Enterprise Server. This starts GitHub CLI's device web authentication flow without changing the repository's Git transport. Do not stop merely to instruct the user to run the command or require them to invoke `/pro:pr` again. Relay the one-time code and URL when interaction is required, wait for authentication to finish, then rerun both stored-credential API validations.
+4. After device authentication, if stored-credential validation still fails, retry the current environment once more. Continue with whichever validated mode succeeded:
+   - Use ordinary `gh` commands when the current environment validated.
+   - Prefix every subsequent `gh` command in this workflow with the same host-appropriate token cleanup when only the stored credential validated.
+   - Keep Git push authentication separate from GitHub API authentication. Preserve the remote's existing SSH or HTTPS transport and validate it with a read-only remote query before pushing; do not run `gh auth setup-git` or change the Git protocol automatically.
+5. Stop only after every applicable candidate and the device-login recovery have failed or user interaction cannot be completed. Report the commands attempted and the final error without exposing secrets.
 
 ## Prepare the branch
 
