@@ -1,0 +1,17 @@
+{
+  "lastSequence": 1,
+  "items": [
+    {
+      "id": 1,
+      "title": "Automatically recover GitHub CLI authentication in Pro PR",
+      "description": "Update the Pro PR workflow to validate environment and stored GitHub credentials, start device authentication when neither works, and resume the same workflow using the credential mode that succeeds.",
+      "category": "feature",
+      "severity": "medium",
+      "fingerprint": "feature|1|automatically-recover-github-cli-authentication-in-pro-pr",
+      "source": "/pro:feature",
+      "sourceBranch": "feat/auto-recover-github-auth",
+      "createdAt": "2026-08-07T21:24:12Z",
+      "status": "in-progress"
+    }
+  ]
+}
