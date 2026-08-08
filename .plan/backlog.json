@@ -1,5 +1,5 @@
 {
-  "lastSequence": 2,
+  "lastSequence": 7,
   "items": [
     {
       "id": 1,
@@ -26,6 +26,69 @@
       "createdAt": "2026-08-08T13:33:32Z",
       "status": "resolved",
       "resolvedAt": "2026-08-08T13:43:54Z"
+    },
+    {
+      "id": 3,
+      "title": "Inventory remaining Claude plugin and skill ports",
+      "description": "Compare the ccplugins Claude marketplace with the Codex plugin repository, identify unported plugins, commands, reusable skills, and supporting integrations, and recommend the next porting work.",
+      "category": "spike",
+      "severity": "medium",
+      "fingerprint": "spike|plugins|inventory-remaining-claude-plugin-skill-ports",
+      "source": "$pro:spike",
+      "sourceBranch": "spike/audit-remaining-plugin-skill-ports",
+      "createdAt": "2026-08-08T16:01:25Z",
+      "status": "resolved",
+      "resolvedAt": "2026-08-08T16:01:25Z",
+      "recommendation": "promote"
+    },
+    {
+      "id": 4,
+      "title": "Port remaining Pro workflows and reusable skills to Codex",
+      "description": "Port the 23 missing Pro command capabilities and assess the 12 reusable Claude skills, two agents, hooks, templates, and nine MCP integrations for Codex-native equivalents. Preserve capability intent while replacing Claude-specific tool names, plugin-root variables, hooks, and invocation semantics.",
+      "category": "feature",
+      "severity": "medium",
+      "fingerprint": "feature|pro-plugin|port-remaining-workflows-and-reusable-skills",
+      "source": "$pro:spike",
+      "sourceBranch": "spike/audit-remaining-plugin-skill-ports",
+      "createdAt": "2026-08-08T16:01:25Z",
+      "status": "open"
+    },
+    {
+      "id": 5,
+      "title": "Port Author plugin to Codex",
+      "description": "Create a Codex Author plugin covering the 10 long-form authoring commands and adapt its bundled CLAUDE.md guidance into Codex-native skill instructions with lifecycle tests and marketplace registration.",
+      "category": "feature",
+      "severity": "medium",
+      "fingerprint": "feature|author-plugin|port-to-codex",
+      "source": "$pro:spike",
+      "sourceBranch": "spike/audit-remaining-plugin-skill-ports",
+      "createdAt": "2026-08-08T16:01:25Z",
+      "status": "open"
+    },
+    {
+      "id": 6,
+      "title": "Port Clip plugin to Codex",
+      "description": "Create a Codex Clip plugin for the six content capture and transformation capabilities, adapting clipboard and web extraction behavior to available Codex tools and consolidating duplicate command and skill definitions where appropriate.",
+      "category": "feature",
+      "severity": "medium",
+      "fingerprint": "feature|clip-plugin|port-to-codex",
+      "source": "$pro:spike",
+      "sourceBranch": "spike/audit-remaining-plugin-skill-ports",
+      "createdAt": "2026-08-08T16:01:25Z",
+      "status": "open"
+    },
+    {
+      "id": 7,
+      "title": "Reconcile backlog before resuming work",
+      "description": "Require Pro Backlog Resume to audit backlog integrity and current repository evidence before selecting work, automatically resolve confidently completed items, repair safe stale metadata, and interview the user when necessity or completion remains ambiguous.",
+      "category": "feature",
+      "severity": "medium",
+      "fingerprint": "feature|7|reconcile-backlog-before-resuming-work",
+      "source": "/pro:feature",
+      "sourceBranch": "feat/reconcile-backlog-before-resume",
+      "createdAt": "2026-08-08T16:12:00Z",
+      "status": "in-progress",
+      "startedAt": "2026-08-08T16:12:00Z"
     }
   ]
 }
