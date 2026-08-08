@@ -11,7 +11,8 @@
       "source": "/pro:feature",
       "sourceBranch": "feat/auto-recover-github-auth",
       "createdAt": "2026-08-07T21:24:12Z",
-      "status": "in-progress"
+      "status": "resolved",
+      "resolvedAt": "2026-08-08T13:22:09Z"
     }
   ]
 }
