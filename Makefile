@@ -23,6 +23,7 @@ validate:
 ## make test      Run repository lifecycle regression checks.
 test:
 	@./scripts/test-plugin-lifecycle.sh
+	@./scripts/test-pr-version-policy.sh
 
 ## make check     Run regression checks and plugin validation.
 check: test validate

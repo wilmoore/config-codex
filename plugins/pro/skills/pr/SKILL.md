@@ -69,10 +69,13 @@ Accepted
 
 ## Check the version
 
-1. Locate the primary version source, such as `package.json`, `Cargo.toml`, `pyproject.toml`, plugin metadata, or `VERSION`. Skip when the project has no version.
-2. Compare the branch version with the base branch.
-3. If unchanged, tell the user. Recommend a minor bump for `feat/*`, patch for `fix/*`, and usually no bump for `docs/*`; obtain the user's choice before changing product versioning.
-4. When a version changed, write `.plan/.done/<normalized-branch>/version-bump.json`:
+1. Read `references/version-policy.md` and apply its relevance-first automatic policy.
+2. Locate the primary version source, such as `package.json`, `Cargo.toml`, `pyproject.toml`, plugin metadata, or `VERSION`. Skip when the project has no version.
+3. Determine whether the branch changes the versioned software artifact. Content, records, data, prose, and operational updates default to no bump even when a package manifest exists only for repository tooling.
+4. When the branch already contains a valid version change, honor it and infer its bump type. When an unchanged version has an unambiguous policy result, apply that result automatically without asking the user.
+5. Ask only when version ownership, format, branch intent, or release policy is genuinely ambiguous or conflicting. Do not interrupt merely because an inferred choice could later be corrected.
+6. When changing a version, update clearly coupled manifests or lockfiles without creating a Git tag. Preserve or refresh repository-specific build metadata using an existing helper when available.
+7. When a version changed, write `.plan/.done/<normalized-branch>/version-bump.json`:
 
 ```json
 {
@@ -82,7 +85,7 @@ Accepted
 }
 ```
 
-Infer `bumpType` by comparing semantic versions; ask when it is ambiguous.
+Infer `bumpType` by comparing semantic versions. Do not create `version-bump.json` when the automatic result is no bump. Include the relevance decision, inference, and resulting version in the PR body and final report.
 
 ## Commit and create the PR
 
