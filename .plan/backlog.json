@@ -1,5 +1,5 @@
 {
-  "lastSequence": 1,
+  "lastSequence": 2,
   "items": [
     {
       "id": 1,
@@ -13,6 +13,19 @@
       "createdAt": "2026-08-07T21:24:12Z",
       "status": "resolved",
       "resolvedAt": "2026-08-08T13:22:09Z"
+    },
+    {
+      "id": 2,
+      "title": "Prevent stale Pro plugin cache skill paths after updates",
+      "description": "Document and automate the local Pro plugin cachebuster, validation, reinstall, and new-thread workflow so repository edits reliably reach Codex without leaving users in stale threads that reference removed cache versions.",
+      "category": "bug",
+      "severity": "medium",
+      "fingerprint": "bug|pro-plugin|stale-cache-skill-path-after-reinstall",
+      "source": "$pro:bug",
+      "sourceBranch": "fix/stale-pro-plugin-cache-skill-path",
+      "createdAt": "2026-08-08T13:33:32Z",
+      "status": "resolved",
+      "resolvedAt": "2026-08-08T13:43:54Z"
     }
   ]
 }
