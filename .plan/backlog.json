@@ -87,8 +87,9 @@
       "source": "/pro:feature",
       "sourceBranch": "feat/reconcile-backlog-before-resume",
       "createdAt": "2026-08-08T16:12:00Z",
-      "status": "in-progress",
-      "startedAt": "2026-08-08T16:12:00Z"
+      "status": "resolved",
+      "startedAt": "2026-08-08T16:12:00Z",
+      "resolvedAt": "2026-08-09T21:37:54Z"
     }
   ]
 }
