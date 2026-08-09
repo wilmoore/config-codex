@@ -24,6 +24,19 @@ grep -Fq 'Automatically set a conclusively completed item to `resolved`' "$backl
 grep -Fq 'conduct a focused interview before changing status or starting work' "$backlog_resume_skill"
 grep -Fq 'Do not silently start or resume multiple independent items' "$backlog_resume_skill"
 
+for skill in demo git-main product-brief product-pitch product-validate; do
+  test -f "plugins/pro/skills/$skill/SKILL.md"
+  test -f "plugins/pro/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/pro/skills/$skill/SKILL.md"
+  grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
+done
+
+grep -Fq 'Do not create reports or modify project files' plugins/pro/skills/demo/SKILL.md
+grep -Fq 'CONFIRM RENAME TO MAIN' plugins/pro/skills/git-main/SKILL.md
+grep -Fq 'Do not claim validation has occurred' plugins/pro/skills/product-brief/SKILL.md
+grep -Fq 'Do not fabricate market sizes' plugins/pro/skills/product-pitch/SKILL.md
+grep -Fq 'Cite every time-sensitive or quantitative claim' plugins/pro/skills/product-validate/SKILL.md
+
 python3 -c '
 import json
 manifest = json.load(open("plugins/pro/.codex-plugin/plugin.json"))

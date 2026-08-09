@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Product Validate"
+  short_description: "Research and stress-test a product idea."
+  default_prompt: "Use $pro:product-validate to rigorously validate my product idea."

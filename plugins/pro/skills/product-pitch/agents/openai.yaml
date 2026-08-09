@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Product Pitch"
+  short_description: "Create an evidence-backed pitch deck outline."
+  default_prompt: "Use $pro:product-pitch to create a pitch outline from my product validation."
