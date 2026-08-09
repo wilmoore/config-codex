@@ -27,7 +27,7 @@
 
 - [x] Inventory and semantically map all 23 public workflows and 12 reusable skills to Codex artifacts.
 - [x] Port the lower-adaptation workflow group and add agent metadata.
-- [ ] Port moderate-adaptation workflows with Codex-native tool and safety instructions.
+- [x] Port moderate-adaptation workflows with Codex-native tool and safety instructions.
 - [ ] Port integration-heavy workflows only after resolving image, browser, hook, MCP, and external-service compatibility.
 - [ ] Reconcile reusable skills, agents, templates, hooks, MCP declarations, scripts, and plugin-wide guidance.
 - [ ] Update plugin manifest/cachebuster and marketplace metadata as required.
@@ -64,6 +64,15 @@
 - Added safeguards for dependency installs, external clones, route-parity claims, instruction-file preservation, Docker lifecycle, ports, and destructive Supabase operations.
 - Each new skill passed `quick_validate.py`.
 - `make check`, `git diff --check`, and a targeted Claude-runtime syntax scan passed.
+
+### Publishing, bounty, social, and extension batch
+
+- Added `bip`, `bip-setup`, `bounty-hunter`, `bounty-recon`, `bounty-scout`, `og`, `social`, and `scaffold-chrome-extension` with generated agent metadata.
+- Required current primary evidence for bounty availability and competition, with separate claim and submission checkpoints.
+- Kept content approval separate from external posting and prohibited storing social credentials in build-in-public configuration.
+- Adapted social assets to available image-generation or repository-native workflows without invented brand facts.
+- Added permission-minimizing Manifest V3 scaffolding and explicit extension reload guidance.
+- Each new skill passed `quick_validate.py`; `make check`, `git diff --check`, and targeted Claude-runtime syntax scans passed.
 
 ## Deferred Issues
 

@@ -5,18 +5,18 @@
 | Source capability | Codex skill | Adaptation group | Status | Primary adaptation |
 |---|---|---|---|---|
 | `app.icon` | `app-icon` | integration-heavy | pending | Use Codex image generation and explicit asset writes. |
-| `bip` | `bip` | moderate | pending | Replace Claude agents with Codex-native research and drafting. |
-| `bip.setup` | `bip-setup` | moderate | pending | Preserve configuration safely without hidden hooks. |
-| `bounty.hunter` | `bounty-hunter` | moderate | pending | Use current web/GitHub evidence and bounded project writes. |
-| `bounty.recon` | `bounty-recon` | moderate | pending | Normalize competitive research and citations. |
-| `bounty.scout` | `bounty-scout` | moderate | pending | Adapt multi-source discovery to available connectors and web tools. |
+| `bip` | `bip` | moderate | implemented | Replace Claude agents with Codex-native research and drafting. |
+| `bip.setup` | `bip-setup` | moderate | implemented | Preserve configuration safely without hidden hooks. |
+| `bounty.hunter` | `bounty-hunter` | moderate | implemented | Use current web/GitHub evidence and bounded project writes. |
+| `bounty.recon` | `bounty-recon` | moderate | implemented | Normalize competitive research and citations. |
+| `bounty.scout` | `bounty-scout` | moderate | implemented | Adapt multi-source discovery to available connectors and web tools. |
 | `content-fight` | `content-fight` | integration-heavy | pending | Replace dual-agent assumptions with supported iteration or optional delegation. |
 | `copy.questions` | `copy-questions` | integration-heavy | pending | Adapt content retrieval and clipboard behavior with approvals. |
 | `demo` | `demo` | lower | implemented | Track processes, avoid implicit installs, support Codex plugins. |
 | `dev.setup` | `dev-setup` | moderate | implemented | Detect package managers and gate installations/config writes. |
 | `evaluate.framework` | `evaluate-framework` | moderate | implemented | Use temporary clones, primary evidence, and Codex artifact comparisons. |
 | `git.main` | `git-main` | lower | implemented | Require exact confirmation and verify every destructive transition. |
-| `og` | `og` | moderate | pending | Consolidate under social metadata while preserving direct invocation. |
+| `og` | `og` | moderate | implemented | Consolidate under social metadata while preserving direct invocation. |
 | `permissionless-proof` | `permissionless-proof` | integration-heavy | pending | Replace Claude browser/MCP assumptions with available Codex tooling. |
 | `product.brief` | `product-brief` | lower | implemented | Collapse command and reusable skill into one canonical skill. |
 | `product.pitch` | `product-pitch` | lower | implemented | Preserve evidence, distinguish placeholders, gate clipboard writes. |
@@ -24,8 +24,8 @@
 | `react.to.next` | `react-to-next` | moderate | implemented | Preserve behavior with framework-aware migration checks. |
 | `rules` | `rules` | moderate | implemented | Translate Claude rule discovery to repository instruction files. |
 | `rules.install` | `rules-install` | moderate | implemented | Gate writes outside the repository and avoid overwriting instructions. |
-| `scaffold.chrome-extension` | `scaffold-chrome-extension` | moderate | pending | Adapt templates and browser-extension verification. |
-| `social` | `social` | moderate | pending | Coordinate social metadata without unsupported MCP assumptions. |
+| `scaffold.chrome-extension` | `scaffold-chrome-extension` | moderate | implemented | Adapt templates and browser-extension verification. |
+| `social` | `social` | moderate | implemented | Coordinate social metadata without unsupported MCP assumptions. |
 | `supabase.local` | `supabase-local` | moderate | implemented | Preserve safe port allocation and local-service lifecycle. |
 
 ## Reusable source material

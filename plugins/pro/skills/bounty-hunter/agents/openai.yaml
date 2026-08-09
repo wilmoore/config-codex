@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Bounty Hunter"
+  short_description: "Execute a verified GitHub bounty workflow."
+  default_prompt: "Use $pro:bounty-hunter to evaluate and pursue this GitHub bounty safely."

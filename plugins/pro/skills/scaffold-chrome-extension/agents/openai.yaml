@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Scaffold Chrome Extension"
+  short_description: "Scaffold or repair a Chrome extension project."
+  default_prompt: "Use $pro:scaffold-chrome-extension to create a production-ready Chrome extension."

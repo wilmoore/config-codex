@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Bounty Recon"
+  short_description: "Analyze competition for an active bounty."
+  default_prompt: "Use $pro:bounty-recon to assess competing attempts for this bounty."

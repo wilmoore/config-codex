@@ -38,6 +38,19 @@ for skill in dev-setup evaluate-framework react-to-next rules rules-install supa
   grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
 done
 
+for skill in bip bip-setup bounty-hunter bounty-recon bounty-scout og scaffold-chrome-extension social; do
+  test -f "plugins/pro/skills/$skill/SKILL.md"
+  test -f "plugins/pro/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/pro/skills/$skill/SKILL.md"
+  grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
+done
+
+grep -Fq 'it does not authorize posting' plugins/pro/skills/bip/SKILL.md
+grep -Fq 'Do not comment, claim, fork, clone, or apply' plugins/pro/skills/bounty-scout/SKILL.md
+grep -Fq 'Repeat recon immediately before submission' plugins/pro/skills/bounty-hunter/SKILL.md
+grep -Fq 'never invent handles' plugins/pro/skills/social/SKILL.md
+grep -Fq 'minimum Manifest V3 permissions' plugins/pro/skills/scaffold-chrome-extension/SKILL.md
+
 test -f plugins/pro/assets/project-guidance.md
 grep -Fq '<!-- pro-guidance:start -->' plugins/pro/assets/project-guidance.md
 grep -Fq 'never claim guaranteed parity' plugins/pro/skills/react-to-next/SKILL.md

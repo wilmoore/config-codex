@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Bounty Scout"
+  short_description: "Find and rank worthwhile development bounties."
+  default_prompt: "Use $pro:bounty-scout to find and rank high-value bounties I can pursue."

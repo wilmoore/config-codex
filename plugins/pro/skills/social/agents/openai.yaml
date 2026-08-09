@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Social"
+  short_description: "Audit and configure complete social metadata."
+  default_prompt: "Use $pro:social to audit and implement this site’s social sharing metadata."
