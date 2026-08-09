@@ -17,6 +17,13 @@ grep -Fq 'start a new Codex thread' readme.md
 grep -Fq 'No such file or directory (os error 2)' readme.md
 grep -Fq 'make install' readme.md
 
+backlog_resume_skill=plugins/pro/skills/backlog-resume/SKILL.md
+grep -Fq 'Treat backlog reconciliation as a mandatory gate' "$backlog_resume_skill"
+grep -Fq 'merged PR or equivalent default-branch implementation conclusively satisfies' "$backlog_resume_skill"
+grep -Fq 'Automatically set a conclusively completed item to `resolved`' "$backlog_resume_skill"
+grep -Fq 'conduct a focused interview before changing status or starting work' "$backlog_resume_skill"
+grep -Fq 'Do not silently start or resume multiple independent items' "$backlog_resume_skill"
+
 python3 -c '
 import json
 manifest = json.load(open("plugins/pro/.codex-plugin/plugin.json"))
