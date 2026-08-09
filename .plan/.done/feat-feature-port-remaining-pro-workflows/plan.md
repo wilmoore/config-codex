@@ -52,7 +52,7 @@
 ### Lower-adaptation batch
 
 - Added canonical `demo`, `git-main`, `product-brief`, `product-pitch`, and `product-validate` skills with generated agent metadata.
-- Added `.plan/feat-feature-port-remaining-pro-workflows/source-map.md` covering all 23 public workflows, 12 reusable skills, and supporting artifacts.
+- Added `.plan/.done/feat-feature-port-remaining-pro-workflows/source-map.md` covering all 23 public workflows, 12 reusable skills, and supporting artifacts.
 - Each new skill passed `quick_validate.py`.
 - `make check` and `git diff --check` passed.
 - A targeted scan found no Claude-only runtime syntax in the new skill files.
@@ -99,3 +99,15 @@
 
 - Author plugin work remains backlog item #5.
 - Clip plugin work remains backlog item #6.
+
+## Related ADRs
+
+- `doc/decisions/001-port-legacy-workflows-as-codex-native-skills.md`
+- `doc/decisions/002-install-pro-guidance-as-managed-agents-block.md`
+
+## Pull Request Preparation
+
+- Archived the completed planning directory under `.plan/.done/feat-feature-port-remaining-pro-workflows/`.
+- Captured the two durable architecture decisions above.
+- Applied the automatic version policy: shipped plugin behavior on a `feat/*` branch requires a minor bump, so `0.3.0` became `0.4.0+codex.20260809223005`.
+- Deferred Author and Clip ports remain represented by existing backlog items #5 and #6; no new `/pro:pr` backlog entries were needed.
