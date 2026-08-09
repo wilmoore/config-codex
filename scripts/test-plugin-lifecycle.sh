@@ -76,6 +76,19 @@ grep -Fq 'Do not claim validation has occurred' plugins/pro/skills/product-brief
 grep -Fq 'Do not fabricate market sizes' plugins/pro/skills/product-pitch/SKILL.md
 grep -Fq 'Cite every time-sensitive or quantitative claim' plugins/pro/skills/product-validate/SKILL.md
 
+coderabbit_policy=plugins/pro/references/coderabbit-review.md
+test -f "$coderabbit_policy"
+grep -Fq 'coderabbit review --agent --base <base-branch>' "$coderabbit_policy"
+grep -Fq 'Run at most once per completed diff' "$coderabbit_policy"
+grep -Fq 'Skip CodeRabbit and record the reason' "$coderabbit_policy"
+if rg -n 'coderabbit --prompt-only' plugins/pro/skills; then
+  echo 'Unsupported CodeRabbit invocation found' >&2
+  exit 1
+fi
+for skill in feature bug chore refactor spike; do
+  grep -Fq '../../references/coderabbit-review.md' "plugins/pro/skills/$skill/SKILL.md"
+done
+
 python3 -c '
 import json
 manifest = json.load(open("plugins/pro/.codex-plugin/plugin.json"))

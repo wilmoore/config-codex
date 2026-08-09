@@ -85,6 +85,16 @@
 - Refreshed the development cachebuster to `0.3.0+codex.20260809222019`, reinstalled `pro@personal`, and verified the installed cache matches the source.
 - CodeRabbit's legacy `--prompt-only` option was unavailable; the documented `review --agent --base main` replacement reached analysis but exited without stored findings, so no CodeRabbit findings were available to act on.
 
+### CodeRabbit review policy correction
+
+- Added a shared `plugins/pro/references/coderabbit-review.md` policy used by `feature`, `bug`, `chore`, `refactor`, and `spike`.
+- Replaced every obsolete `coderabbit --prompt-only` skill invocation with the supported `coderabbit review --agent --base <base-branch>` policy.
+- Limited CodeRabbit to explicit requests, high-risk runtime changes, broad executable surfaces, substantial cross-boundary refactors, or unfamiliar integrations with concrete expected value.
+- Required skips for low-value documentation, planning, content, data, operational-record, metadata, cachebuster, version-only, narrow well-tested, and disposable-spike changes.
+- Limited reviews and retries so authentication, organization, quota, service, or empty-result failures do not block required local verification.
+- Skipped CodeRabbit for this policy-only change because it modifies skill documentation and regression assertions with complete deterministic coverage.
+- Affected skills passed `quick_validate.py`; `make check` and `git diff --check` passed.
+
 ## Deferred Issues
 
 - Author plugin work remains backlog item #5.
