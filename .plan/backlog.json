@@ -51,8 +51,9 @@
       "source": "$pro:spike",
       "sourceBranch": "feat/feature-port-remaining-pro-workflows",
       "createdAt": "2026-08-08T16:01:25Z",
-      "status": "in-progress",
-      "startedAt": "2026-08-09T21:48:28Z"
+      "status": "resolved",
+      "startedAt": "2026-08-09T21:48:28Z",
+      "resolvedAt": "2026-08-09T22:47:12Z"
     },
     {
       "id": 5,
