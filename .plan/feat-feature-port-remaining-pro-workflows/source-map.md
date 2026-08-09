@@ -4,20 +4,20 @@
 
 | Source capability | Codex skill | Adaptation group | Status | Primary adaptation |
 |---|---|---|---|---|
-| `app.icon` | `app-icon` | integration-heavy | pending | Use Codex image generation and explicit asset writes. |
+| `app.icon` | `app-icon` | integration-heavy | implemented | Use Codex image generation and explicit asset writes. |
 | `bip` | `bip` | moderate | implemented | Replace Claude agents with Codex-native research and drafting. |
 | `bip.setup` | `bip-setup` | moderate | implemented | Preserve configuration safely without hidden hooks. |
 | `bounty.hunter` | `bounty-hunter` | moderate | implemented | Use current web/GitHub evidence and bounded project writes. |
 | `bounty.recon` | `bounty-recon` | moderate | implemented | Normalize competitive research and citations. |
 | `bounty.scout` | `bounty-scout` | moderate | implemented | Adapt multi-source discovery to available connectors and web tools. |
-| `content-fight` | `content-fight` | integration-heavy | pending | Replace dual-agent assumptions with supported iteration or optional delegation. |
-| `copy.questions` | `copy-questions` | integration-heavy | pending | Adapt content retrieval and clipboard behavior with approvals. |
+| `content-fight` | `content-fight` | integration-heavy | implemented | Replace dual-agent assumptions with supported iteration or optional delegation. |
+| `copy.questions` | `copy-questions` | integration-heavy | implemented | Adapt content retrieval and clipboard behavior with approvals. |
 | `demo` | `demo` | lower | implemented | Track processes, avoid implicit installs, support Codex plugins. |
 | `dev.setup` | `dev-setup` | moderate | implemented | Detect package managers and gate installations/config writes. |
 | `evaluate.framework` | `evaluate-framework` | moderate | implemented | Use temporary clones, primary evidence, and Codex artifact comparisons. |
 | `git.main` | `git-main` | lower | implemented | Require exact confirmation and verify every destructive transition. |
 | `og` | `og` | moderate | implemented | Consolidate under social metadata while preserving direct invocation. |
-| `permissionless-proof` | `permissionless-proof` | integration-heavy | pending | Replace Claude browser/MCP assumptions with available Codex tooling. |
+| `permissionless-proof` | `permissionless-proof` | integration-heavy | implemented | Replace Claude browser/MCP assumptions with available Codex tooling. |
 | `product.brief` | `product-brief` | lower | implemented | Collapse command and reusable skill into one canonical skill. |
 | `product.pitch` | `product-pitch` | lower | implemented | Preserve evidence, distinguish placeholders, gate clipboard writes. |
 | `product.validate` | `product-validate` | lower | implemented | Require current research, direct citations, and explicit uncertainty. |

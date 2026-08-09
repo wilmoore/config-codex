@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Content Fight"
+  short_description: "Critique and iteratively strengthen content."
+  default_prompt: "Use $pro:content-fight to rigorously critique and improve this content."

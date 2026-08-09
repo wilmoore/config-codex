@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro App Icon"
+  short_description: "Generate and integrate cross-platform app icons."
+  default_prompt: "Use $pro:app-icon to create and integrate a new icon for this app."

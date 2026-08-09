@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Copy Questions"
+  short_description: "Collect recent questions into clean Markdown."
+  default_prompt: "Use $pro:copy-questions to collect the unanswered questions from our conversation."

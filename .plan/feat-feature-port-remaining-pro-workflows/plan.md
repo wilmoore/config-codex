@@ -28,11 +28,11 @@
 - [x] Inventory and semantically map all 23 public workflows and 12 reusable skills to Codex artifacts.
 - [x] Port the lower-adaptation workflow group and add agent metadata.
 - [x] Port moderate-adaptation workflows with Codex-native tool and safety instructions.
-- [ ] Port integration-heavy workflows only after resolving image, browser, hook, MCP, and external-service compatibility.
-- [ ] Reconcile reusable skills, agents, templates, hooks, MCP declarations, scripts, and plugin-wide guidance.
-- [ ] Update plugin manifest/cachebuster and marketplace metadata as required.
-- [ ] Extend lifecycle tests to cover skill inventory, manifests, and critical behavioral invariants.
-- [ ] Run validation, regression tests, diff checks, and targeted manual review.
+- [x] Port integration-heavy workflows only after resolving image, browser, hook, MCP, and external-service compatibility.
+- [x] Reconcile reusable skills, agents, templates, hooks, MCP declarations, scripts, and plugin-wide guidance.
+- [x] Update plugin manifest/cachebuster and marketplace metadata as required.
+- [x] Extend lifecycle tests to cover skill inventory, manifests, and critical behavioral invariants.
+- [x] Run validation, regression tests, diff checks, and targeted manual review.
 
 ## Risks
 
@@ -73,6 +73,17 @@
 - Adapted social assets to available image-generation or repository-native workflows without invented brand facts.
 - Added permission-minimizing Manifest V3 scaffolding and explicit extension reload guidance.
 - Each new skill passed `quick_validate.py`; `make check`, `git diff --check`, and targeted Claude-runtime syntax scans passed.
+
+### Integration-heavy and artifact-reconciliation batch
+
+- Added `app-icon`, `content-fight`, `copy-questions`, and `permissionless-proof` with generated agent metadata.
+- Preserved the app-icon source license and routed generation through Codex's installed `imagegen` capability.
+- Bounded adversarial content iteration, gated clipboard writes, and required ownership or authorization for website proofs.
+- Recorded decisions for all source agents, hooks, templates, MCP integrations, wrapper scripts, reusable skills, and plugin-wide guidance in `supporting-artifacts.md`.
+- Confirmed the plugin contains all 50 expected public skills: 27 existing plus 23 ports.
+- Each final-batch skill passed `quick_validate.py`; `make check` and `git diff --check` passed.
+- Refreshed the development cachebuster to `0.3.0+codex.20260809222019`, reinstalled `pro@personal`, and verified the installed cache matches the source.
+- CodeRabbit's legacy `--prompt-only` option was unavailable; the documented `review --agent --base main` replacement reached analysis but exited without stored findings, so no CodeRabbit findings were available to act on.
 
 ## Deferred Issues
 
