@@ -57,6 +57,14 @@
 - `make check` and `git diff --check` passed.
 - A targeted scan found no Claude-only runtime syntax in the new skill files.
 
+### Repository and setup batch
+
+- Added `dev-setup`, `evaluate-framework`, `react-to-next`, `rules`, `rules-install`, and `supabase-local` with generated agent metadata.
+- Adapted global Claude rule symlinks into an optional bounded `AGENTS.md` managed block at `plugins/pro/assets/project-guidance.md`.
+- Added safeguards for dependency installs, external clones, route-parity claims, instruction-file preservation, Docker lifecycle, ports, and destructive Supabase operations.
+- Each new skill passed `quick_validate.py`.
+- `make check`, `git diff --check`, and a targeted Claude-runtime syntax scan passed.
+
 ## Deferred Issues
 
 - Author plugin work remains backlog item #5.

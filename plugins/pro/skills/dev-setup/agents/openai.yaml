@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Dev Setup"
+  short_description: "Set up safe local development server management."
+  default_prompt: "Use $pro:dev-setup to configure this project’s local development servers."

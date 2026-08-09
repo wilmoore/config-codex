@@ -31,6 +31,19 @@ for skill in demo git-main product-brief product-pitch product-validate; do
   grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
 done
 
+for skill in dev-setup evaluate-framework react-to-next rules rules-install supabase-local; do
+  test -f "plugins/pro/skills/$skill/SKILL.md"
+  test -f "plugins/pro/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/pro/skills/$skill/SKILL.md"
+  grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
+done
+
+test -f plugins/pro/assets/project-guidance.md
+grep -Fq '<!-- pro-guidance:start -->' plugins/pro/assets/project-guidance.md
+grep -Fq 'never claim guaranteed parity' plugins/pro/skills/react-to-next/SKILL.md
+grep -Fq 'do not modify global Codex configuration' plugins/pro/skills/rules-install/SKILL.md
+grep -Fq 'Never recommend broad Docker pruning' plugins/pro/skills/supabase-local/SKILL.md
+
 grep -Fq 'Do not create reports or modify project files' plugins/pro/skills/demo/SKILL.md
 grep -Fq 'CONFIRM RENAME TO MAIN' plugins/pro/skills/git-main/SKILL.md
 grep -Fq 'Do not claim validation has occurred' plugins/pro/skills/product-brief/SKILL.md

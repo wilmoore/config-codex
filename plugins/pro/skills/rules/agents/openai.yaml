@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Rules"
+  short_description: "Preview Pro’s optional project guidance."
+  default_prompt: "Use $pro:rules to show the optional Pro project guidance and its installation status."
