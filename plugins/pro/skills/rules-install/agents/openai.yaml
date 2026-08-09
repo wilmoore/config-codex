@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Rules Install"
+  short_description: "Safely merge Pro guidance into AGENTS.md."
+  default_prompt: "Use $pro:rules-install to install the optional Pro guidance in this repository."

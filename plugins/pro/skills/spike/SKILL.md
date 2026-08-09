@@ -17,4 +17,4 @@ Conclude with one recommendation:
 - promote: open follow-up implementation work with explicit requirements;
 - merge: only when the artifact is intentionally production-ready and verified.
 
-State remaining uncertainty and update backlog items accordingly. CodeRabbit is optional for disposable experiments but appropriate if merge is recommended.
+State remaining uncertainty and update backlog items accordingly. When considering CodeRabbit, read `../../references/coderabbit-review.md` and apply its value gate. Skip it for disposable experiments; consider one review only when merge is recommended and the executable diff warrants the cost.

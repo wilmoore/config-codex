@@ -24,6 +24,71 @@ grep -Fq 'Automatically set a conclusively completed item to `resolved`' "$backl
 grep -Fq 'conduct a focused interview before changing status or starting work' "$backlog_resume_skill"
 grep -Fq 'Do not silently start or resume multiple independent items' "$backlog_resume_skill"
 
+for skill in demo git-main product-brief product-pitch product-validate; do
+  test -f "plugins/pro/skills/$skill/SKILL.md"
+  test -f "plugins/pro/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/pro/skills/$skill/SKILL.md"
+  grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
+done
+
+for skill in dev-setup evaluate-framework react-to-next rules rules-install supabase-local; do
+  test -f "plugins/pro/skills/$skill/SKILL.md"
+  test -f "plugins/pro/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/pro/skills/$skill/SKILL.md"
+  grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
+done
+
+for skill in bip bip-setup bounty-hunter bounty-recon bounty-scout og scaffold-chrome-extension social; do
+  test -f "plugins/pro/skills/$skill/SKILL.md"
+  test -f "plugins/pro/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/pro/skills/$skill/SKILL.md"
+  grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
+done
+
+for skill in app-icon content-fight copy-questions permissionless-proof; do
+  test -f "plugins/pro/skills/$skill/SKILL.md"
+  test -f "plugins/pro/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/pro/skills/$skill/SKILL.md"
+  grep -Fq "\$pro:$skill" "plugins/pro/skills/$skill/agents/openai.yaml"
+done
+
+test -f plugins/pro/skills/app-icon/LICENSE.txt
+grep -Fq "installed \`imagegen\` capability" plugins/pro/skills/app-icon/SKILL.md
+grep -Fq 'bounded loop of at most five rounds' plugins/pro/skills/content-fight/SKILL.md
+grep -Fq 'Ask for explicit approval before accessing the system clipboard' plugins/pro/skills/copy-questions/SKILL.md
+grep -Fq 'confirm the user owns the site or is authorized' plugins/pro/skills/permissionless-proof/SKILL.md
+
+grep -Fq 'it does not authorize posting' plugins/pro/skills/bip/SKILL.md
+grep -Fq 'Do not comment, claim, fork, clone, or apply' plugins/pro/skills/bounty-scout/SKILL.md
+grep -Fq 'Repeat recon immediately before submission' plugins/pro/skills/bounty-hunter/SKILL.md
+grep -Fq 'never invent handles' plugins/pro/skills/social/SKILL.md
+grep -Fq 'minimum Manifest V3 permissions' plugins/pro/skills/scaffold-chrome-extension/SKILL.md
+
+test -f plugins/pro/assets/project-guidance.md
+grep -Fq '<!-- pro-guidance:start -->' plugins/pro/assets/project-guidance.md
+grep -Fq 'never claim guaranteed parity' plugins/pro/skills/react-to-next/SKILL.md
+grep -Fq 'do not modify global Codex configuration' plugins/pro/skills/rules-install/SKILL.md
+grep -Fq 'Never recommend broad Docker pruning' plugins/pro/skills/supabase-local/SKILL.md
+
+grep -Fq 'Do not create reports or modify project files' plugins/pro/skills/demo/SKILL.md
+grep -Fq 'CONFIRM RENAME TO MAIN' plugins/pro/skills/git-main/SKILL.md
+grep -Fq 'Do not claim validation has occurred' plugins/pro/skills/product-brief/SKILL.md
+grep -Fq 'Do not fabricate market sizes' plugins/pro/skills/product-pitch/SKILL.md
+grep -Fq 'Cite every time-sensitive or quantitative claim' plugins/pro/skills/product-validate/SKILL.md
+
+coderabbit_policy=plugins/pro/references/coderabbit-review.md
+test -f "$coderabbit_policy"
+grep -Fq 'coderabbit review --agent --base <base-branch>' "$coderabbit_policy"
+grep -Fq 'Run at most once per completed diff' "$coderabbit_policy"
+grep -Fq 'Skip CodeRabbit and record the reason' "$coderabbit_policy"
+if rg -n 'coderabbit --prompt-only' plugins/pro/skills; then
+  echo 'Unsupported CodeRabbit invocation found' >&2
+  exit 1
+fi
+for skill in feature bug chore refactor spike; do
+  grep -Fq '../../references/coderabbit-review.md' "plugins/pro/skills/$skill/SKILL.md"
+done
+
 python3 -c '
 import json
 manifest = json.load(open("plugins/pro/.codex-plugin/plugin.json"))

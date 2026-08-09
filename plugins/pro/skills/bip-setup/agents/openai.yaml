@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Build in Public Setup"
+  short_description: "Configure voice and cadence for public updates."
+  default_prompt: "Use $pro:bip-setup to configure my build-in-public voice and workflow."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Supabase Local"
+  short_description: "Configure and manage local Supabase safely."
+  default_prompt: "Use $pro:supabase-local to set up or inspect this project’s local Supabase environment."

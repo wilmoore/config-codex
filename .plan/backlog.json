@@ -49,9 +49,10 @@
       "severity": "medium",
       "fingerprint": "feature|pro-plugin|port-remaining-workflows-and-reusable-skills",
       "source": "$pro:spike",
-      "sourceBranch": "spike/audit-remaining-plugin-skill-ports",
+      "sourceBranch": "feat/feature-port-remaining-pro-workflows",
       "createdAt": "2026-08-08T16:01:25Z",
-      "status": "open"
+      "status": "in-progress",
+      "startedAt": "2026-08-09T21:48:28Z"
     },
     {
       "id": 5,

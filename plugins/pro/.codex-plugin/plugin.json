@@ -1,6 +1,6 @@
 {
   "name": "pro",
-  "version": "0.3.0+codex.20260808203901",
+  "version": "0.4.0+codex.20260809223005",
   "description": "Structured planning, implementation, backlog, auditing, documentation, onboarding, operations, pull request, and delivery workflows.",
   "author": {
     "name": "Wil Moore"

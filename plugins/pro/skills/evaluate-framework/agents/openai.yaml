@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Evaluate Framework"
+  short_description: "Compare an external framework with this project."
+  default_prompt: "Use $pro:evaluate-framework to evaluate this external framework against the current project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Product Brief"
+  short_description: "Distill raw ideas into structured product briefs."
+  default_prompt: "Use $pro:product-brief to turn my idea into a clear product brief."

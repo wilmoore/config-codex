@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Open Graph"
+  short_description: "Create and verify social sharing previews."
+  default_prompt: "Use $pro:og to create the Open Graph image and metadata for this site."

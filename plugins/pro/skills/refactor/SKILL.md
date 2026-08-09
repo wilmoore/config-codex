@@ -11,4 +11,4 @@ Review relevant ADRs, repository conventions, tests, and call sites. State the s
 
 Establish current behavior with tests before substantial edits. Refactor in small steps, looking for duplication, magic values, hardcoded user-facing strings, unclear types, weak error handling, and unnecessary coupling. Do not silently change public APIs, persistence formats, output, or user-visible behavior. If a behavior change becomes necessary, stop and surface it as a separate decision.
 
-Run the relevant test, type, lint, and build checks; compare behavior at affected boundaries. Run `coderabbit --prompt-only` when available. Record deferred issues and verification evidence in the plan.
+Run the relevant test, type, lint, and build checks; compare behavior at affected boundaries. When considering CodeRabbit, read `../../references/coderabbit-review.md` and apply its value gate, reserving it for substantial cross-boundary refactors. Record deferred issues and verification evidence in the plan.

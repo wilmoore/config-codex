@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Build in Public"
+  short_description: "Review and manage shareable development updates."
+  default_prompt: "Use $pro:bip to review my build-in-public content queue."

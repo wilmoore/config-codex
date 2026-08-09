@@ -55,7 +55,7 @@ Preserve existing fields and formatting where practical. Never reuse a sequence 
 2. Follow repository instructions and existing conventions.
 3. Test in proportion to risk. For web UI work, prefer available browser automation for rendered state, console errors, and network behavior.
 4. When debugging, inspect existing application logs before asking the user to reproduce. Prefer stdout/stderr over adding persistent application-level file logging.
-5. Run `coderabbit --prompt-only` when available. Treat its output as review input, verify findings, and address relevant issues.
+5. When considering CodeRabbit, read `../../references/coderabbit-review.md` and apply its value gate. Treat any output as review input, verify findings, and address only relevant issues.
 6. Add genuinely deferred work to the project backlog with `source: "/pro:feature"` and the current `sourceBranch`.
 7. Update `plan.md` with the delivered result and verification evidence.
 

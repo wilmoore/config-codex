@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Git Main"
+  short_description: "Safely standardize the default branch as main."
+  default_prompt: "Use $pro:git-main to standardize this repository default branch as main."

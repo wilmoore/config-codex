@@ -23,6 +23,6 @@ Initialize `.plan/backlog.json` if needed, increment `lastSequence`, and append 
 4. Implement the smallest durable fix consistent with repository conventions and ADRs.
 5. Add a regression test that fails for the original defect and passes with the fix.
 6. Re-run the original reproduction and relevant checks. For web apps, use available browser automation for rendered state, console errors, and network behavior.
-7. Run `coderabbit --prompt-only` when available, verify its findings, and address relevant issues.
+7. When considering CodeRabbit, read `../../references/coderabbit-review.md` and apply its value gate. Verify any findings and address only relevant issues.
 
 Record deferred work in the backlog and update `plan.md` with the root cause and verification evidence. Do not claim the bug is fixed without verifying the original failure mode.

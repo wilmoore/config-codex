@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Demo"
+  short_description: "Interactively demonstrate a project’s capabilities."
+  default_prompt: "Use $pro:demo to show me what this project does."

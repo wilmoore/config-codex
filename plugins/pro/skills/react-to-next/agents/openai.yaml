@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro React to Next"
+  short_description: "Migrate a React SPA to Next.js safely."
+  default_prompt: "Use $pro:react-to-next to plan and execute this React-to-Next.js migration."

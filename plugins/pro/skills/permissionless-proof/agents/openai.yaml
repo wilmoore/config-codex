@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pro Permissionless Proof"
+  short_description: "Build an authorized evidence-backed website proof."
+  default_prompt: "Use $pro:permissionless-proof to rebuild this authorized website as a verified proof."
