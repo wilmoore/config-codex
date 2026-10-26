@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author compile"
+  short_description: "Compile a book into publishing formats."
+  default_prompt: "Use $author:compile to compile this book project."

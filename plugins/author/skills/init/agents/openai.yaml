@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author init"
+  short_description: "Initialize a Markdown-native book project."
+  default_prompt: "Use $author:init to initialize a new book project."

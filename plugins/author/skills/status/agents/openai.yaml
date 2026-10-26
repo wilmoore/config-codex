@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author status"
+  short_description: "Report inferred manuscript progress."
+  default_prompt: "Use $author:status to assess this book project."

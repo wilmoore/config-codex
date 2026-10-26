@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author publish"
+  short_description: "Prepare a traditional publishing package."
+  default_prompt: "Use $author:publish to prepare this book for publisher outreach."
