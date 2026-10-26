@@ -1,24 +1,25 @@
-# Pro for Codex
+# Pro and Author for Codex
 
-This repository contains the source for the local `pro` Codex plugin. Codex does not load these
+This repository contains the source for the local `pro` and `author` Codex plugins. Codex does not load these
 skills directly from the checkout. The local path and installed cache form this chain:
 
 ```text
-this repository/plugins/pro
-  <- ~/plugins/pro (symlink)
+this repository/plugins/<plugin>
+  <- ~/plugins/<plugin> (symlink)
   <- personal marketplace plugin source
-  -> ~/.codex/plugins/cache/personal/pro/<manifest-version>/skills
+  -> ~/.codex/plugins/cache/personal/<plugin>/<manifest-version>/skills
   -> a newly started Codex thread
 ```
 
 The personal marketplace is discovered automatically at
-`~/.agents/plugins/marketplace.json`. Its `pro` entry points at `~/plugins/pro`, which is a symlink
+`~/.agents/plugins/marketplace.json`. Its entries point at `~/plugins/<plugin>`, which are symlinks
 to this checkout. No skill-by-skill links into `~/.codex/skills` are needed.
 
 ## Requirements
 
 - `codex` on `PATH`
 - Python 3
+- PyYAML for Python, or `uv` as the isolated validation fallback
 - Codex's built-in `plugin-creator` skill at
   `~/.codex/skills/.system/plugin-creator`
 - The personal marketplace entry and `~/plugins/pro` source link described above
@@ -71,6 +72,7 @@ make doctor     # inspect source, marketplace, and installed-cache wiring
 make validate   # validate the plugin structure and every skill
 make test       # run repository lifecycle regression checks
 make check      # run test and validate
-make install    # cachebust, validate, reinstall, and verify
+make install    # cachebust, validate, reinstall, and verify Pro
+make install-author # cachebust, validate, reinstall, and verify Author
 make verify     # verify the current installed cache against the source
 ```

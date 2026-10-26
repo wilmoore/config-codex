@@ -6,3 +6,4 @@ Architecture Decision Records capture durable project decisions, their context, 
 
 - [001. Port legacy workflows as Codex-native skills](001-port-legacy-workflows-as-codex-native-skills.md)
 - [002. Install Pro guidance as a managed AGENTS.md block](002-install-pro-guidance-as-managed-agents-block.md)
+- [003. Package Author as a standalone Codex plugin](003-package-author-as-a-standalone-codex-plugin.md)
