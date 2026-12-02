@@ -63,9 +63,10 @@
       "severity": "medium",
       "fingerprint": "feature|author-plugin|port-to-codex",
       "source": "$pro:spike",
-      "sourceBranch": "spike/audit-remaining-plugin-skill-ports",
+      "sourceBranch": "feat/feature-port-author-plugin",
       "createdAt": "2026-08-08T16:01:25Z",
-      "status": "open"
+      "status": "in-progress",
+      "startedAt": "2026-08-09T23:35:45Z"
     },
     {
       "id": 6,

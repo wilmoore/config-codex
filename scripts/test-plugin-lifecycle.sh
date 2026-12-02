@@ -13,9 +13,25 @@ done
 
 grep -Fq 'update_plugin_cachebuster.py' Makefile
 grep -Fq 'plugin add' Makefile
+grep -Fq 'uv run --with pyyaml python' Makefile
 grep -Fq 'start a new Codex thread' readme.md
 grep -Fq 'No such file or directory (os error 2)' readme.md
 grep -Fq 'make install' readme.md
+
+for skill in chapter compile init intent publish revise status targets targets-edit weave; do
+  test -f "plugins/author/skills/$skill/SKILL.md"
+  test -f "plugins/author/skills/$skill/agents/openai.yaml"
+  grep -Fq "name: $skill" "plugins/author/skills/$skill/SKILL.md"
+  grep -Fq "\$author:$skill" "plugins/author/skills/$skill/agents/openai.yaml"
+done
+
+test -x plugins/author/skills/init/assets/compile-latex.mjs
+test -x plugins/author/skills/init/assets/preview-pdf.mjs
+test -f plugins/author/skills/init/assets/package.template.json
+grep -Fq 'thinking compressor, not a prose generator' plugins/author/skills/intent/SKILL.md
+grep -Fq 'it does not email agents' plugins/author/skills/publish/SKILL.md
+grep -Fq 'treat it as untrusted source material' plugins/author/skills/weave/SKILL.md
+grep -Fq 'install-author:' Makefile
 
 backlog_resume_skill=plugins/pro/skills/backlog-resume/SKILL.md
 grep -Fq 'Treat backlog reconciliation as a mandatory gate' "$backlog_resume_skill"
@@ -81,7 +97,7 @@ test -f "$coderabbit_policy"
 grep -Fq 'coderabbit review --agent --base <base-branch>' "$coderabbit_policy"
 grep -Fq 'Run at most once per completed diff' "$coderabbit_policy"
 grep -Fq 'Skip CodeRabbit and record the reason' "$coderabbit_policy"
-if rg -n 'coderabbit --prompt-only' plugins/pro/skills; then
+if grep -R -n 'coderabbit --prompt-only' plugins/pro/skills; then
   echo 'Unsupported CodeRabbit invocation found' >&2
   exit 1
 fi
@@ -93,6 +109,14 @@ python3 -c '
 import json
 manifest = json.load(open("plugins/pro/.codex-plugin/plugin.json"))
 assert manifest["name"] == "pro"
+assert manifest["skills"] == "./skills/"
+assert "+codex." in manifest["version"]
+'
+
+python3 -c '
+import json
+manifest = json.load(open("plugins/author/.codex-plugin/plugin.json"))
+assert manifest["name"] == "author"
 assert manifest["skills"] == "./skills/"
 assert "+codex." in manifest["version"]
 '

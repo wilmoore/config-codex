@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author chapter"
+  short_description: "Create or safely edit book chapters."
+  default_prompt: "Use $author:chapter to create or edit a chapter."

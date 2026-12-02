@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author weave"
+  short_description: "Integrate source content into a manuscript."
+  default_prompt: "Use $author:weave to integrate this content into the book."

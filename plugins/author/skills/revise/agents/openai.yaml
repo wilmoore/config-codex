@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author revise"
+  short_description: "Revise manuscript prose with safeguards."
+  default_prompt: "Use $author:revise to improve this manuscript section."

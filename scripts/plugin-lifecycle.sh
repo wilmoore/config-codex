@@ -1,11 +1,11 @@
 #!/bin/sh
 set -eu
 
-plugin_name=pro
-plugin_path=./plugins/pro
+plugin_name=${PLUGIN_NAME:-pro}
+plugin_path=./plugins/$plugin_name
 marketplace_path=${MARKETPLACE_PATH:-"$HOME/.agents/plugins/marketplace.json"}
-source_path=${PLUGIN_SOURCE_PATH:-"$HOME/plugins/pro"}
-cache_root=${PLUGIN_CACHE_ROOT:-"$HOME/.codex/plugins/cache/personal/pro"}
+source_path=${PLUGIN_SOURCE_PATH:-"$HOME/plugins/$plugin_name"}
+cache_root=${PLUGIN_CACHE_ROOT:-"$HOME/.codex/plugins/cache/personal/$plugin_name"}
 
 fail() {
   printf 'error: %s\n' "$*" >&2

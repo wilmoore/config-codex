@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author targets"
+  short_description: "Compare manuscript progress with targets."
+  default_prompt: "Use $author:targets to show this book’s progress against its goals."

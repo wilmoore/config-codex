@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author targets edit"
+  short_description: "Safely edit manuscript target ranges."
+  default_prompt: "Use $author:targets-edit to update this book’s targets."

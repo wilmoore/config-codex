@@ -1,0 +1,27 @@
+{
+  "name": "author",
+  "version": "0.1.0+codex.20261026023711",
+  "description": "Markdown-native long-form authoring and traditional publishing workflows.",
+  "author": {
+    "name": "Wil Moore III"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Author",
+    "shortDescription": "Write and publish Markdown-native books.",
+    "longDescription": "Author initializes book projects, structures intent, creates and revises chapters, integrates source material, tracks progress, compiles manuscripts, and prepares traditional publishing packages.",
+    "developerName": "Wil Moore III",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Initialize a Markdown-native book project.",
+      "Create, revise, or weave content into a chapter.",
+      "Show manuscript status and writing targets.",
+      "Compile the manuscript into publishing formats.",
+      "Prepare a traditional publishing package."
+    ]
+  }
+}

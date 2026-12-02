@@ -1,0 +1,4 @@
+interface:
+  display_name: "Author intent"
+  short_description: "Compress raw ideas into chapter intent."
+  default_prompt: "Use $author:intent to shape this input into a chapter brief."
