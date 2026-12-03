@@ -65,8 +65,9 @@
       "source": "$pro:spike",
       "sourceBranch": "feat/feature-port-author-plugin",
       "createdAt": "2026-08-08T16:01:25Z",
-      "status": "in-progress",
-      "startedAt": "2026-08-09T23:35:45Z"
+      "status": "resolved",
+      "startedAt": "2026-08-09T23:35:45Z",
+      "resolvedAt": "2026-12-02T00:01:29Z"
     },
     {
       "id": 6,
